@@ -1,0 +1,20 @@
+<?php
+return [
+'new'=>'New Question',
+'quizze'=>'Quizze',
+'content'=>'Content Title',
+'answer'=>'Answer',
+'mark'=>'Mark',
+'teacher'=>'Teacher',
+'processes'=>'Processes',
+'content_ar'=>'Content Title (ar)',
+'content_en'=>'Content Title (en)',
+'subject'=>' Subject',
+'update_question'=>'Update Question',
+'edit'=>'Edit Question',
+'delete'=>'Delete Question',
+'questionType'=>'Question Type',
+'number_of_choices'=>'Number of Choices',
+'right'=>'Right Choice',
+'number_of_connections'=>'Number of Connections',
+];

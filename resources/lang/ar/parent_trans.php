@@ -1,0 +1,41 @@
+<?php
+
+return [
+'Email'=>'البريد الالكتروني',
+'Password'=>'كلمة المرور',
+'Name_Father'=>'اسم الأب بالعربية',
+'Name_Father_en'=>'اسم الأب بالانكليزية',
+'father_job_ar'=>'عمل الأب بالعربية',
+'father_job_en'=>'عمل الأب بالانجليزية',
+'National_ID_Father'=>'الرقم الوطني ',
+'Passport_ID_Father'=>'رقم جواز السفر ',
+'Phone_Father'=>'رقم الهاتف',
+'Nationality_Father_id'=>'جنسية الأب',
+'Blood_Type_Father_id'=>'زمرة دم الأب',
+'Address_Father'=>'عنوان الأب',
+'Next'=>'التالي',
+'Choose'=>'اختر',
+'Parent_delete_title'=>'حذف الأب',
+'Processes'=>'العمليات',
+
+
+'Name_Mother'=>'اسم الأم بالعربية',
+'Name_Mother_en'=>'اسم الأم بالانكليزية',
+'Job_Mother'=>'عمل الأم بالعربية',
+'Job_Mother_en'=>'عمل الأم بالانجليزية',
+'National_ID_Mother'=>'الرقم الوطني ',
+'Passport_ID_Mother'=>'رقم جواز السفر ',
+'Phone_Mother'=>'رقم الهاتف',
+'Nationality_Father_id'=>'جنسية الأم',
+'Blood_Type_Father_id'=>'زمرة دم الأم',
+'Address_Mother'=>'عنوان الأم',
+'Back'=>'رجوع',
+'Step1'=>'معلومات الأب',
+'Step2'=>'معلومات الأم',
+'Step3'=>'تأكيد المعلومات و المرفقات',
+'Finish'=>'حفظ',
+'Attachments'=>'المرفقات',
+'Parent_delete_msg'=>' هل أنت متأكد من الحذف؟!',
+
+'add_parent'=>'إضافة ولي أمر',
+];

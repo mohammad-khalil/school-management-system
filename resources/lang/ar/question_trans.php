@@ -1,0 +1,20 @@
+<?php
+return [
+'new'=>'سؤال جديد',
+'content'=>'نص السؤال',
+'answer'=>'الجواب',
+'mark'=>'الدرجة',
+'processes'=>'العمليات',
+'content_ar'=>'نص السؤال (بالعربية)',
+'content_en'=>'نص السؤال (بالانجليزية)',
+'quizze'=>'الاختبار',
+'subject'=>'المادة',
+'teacher'=>'المدرس',
+'update_question'=>'تحديث السؤال',
+'edit'=>'تعديل السؤال',
+'delete'=>'حذف السؤال',
+'questionType'=>'نوع السؤال',
+'number_of_choices'=>'عدد الخيارات',
+'right'=>'الخيار الصحيح',
+'number_of_connections'=>'عدد التوصيلات',
+];
